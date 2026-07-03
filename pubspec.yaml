@@ -1,0 +1,9 @@
+name: learning_mobile_workspace
+publish_to: none
+
+environment:
+  sdk: ^3.12.2
+
+workspace:
+  - apps/core_academy
+  - packages/learning_app_core
